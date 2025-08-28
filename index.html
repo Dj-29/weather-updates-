@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>meteo</title>
+  </head>
+  <body>
+    <div class="header">
+      <div class="date" id="currentdate">today</div>
+      <div class="time" id="currenttime">GMT +1 | --:--:--</div>
+    </div>
+
+    <div class="container">
+      <div class="meteo-boxes">
+        <div class="meteo" id="weather">
+          <div class="temperature" id="temperature">...</div>
+          <div class="feeling">temperature</div>
+        </div>
+
+        <div class="wind-box">
+          <div class="wind-speed" id="windspeed">-- km/h</div>
+          <div class="wind-text">wind speed</div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="meteo-items">
+          <div class="detail-value" id="humidity">--%</div>
+          <div class="detail-text">humidity</div>
+        </div>
+
+        <div class="meteo-items">
+          <div class="detail-value" id="precipitation">-- mm</div>
+          <div class="detail-text">precipitation</div>
+        </div>
+
+        <div class="meteo-items">
+          <div class="detail-value" id="pressure">-- hPa</div>
+          <div class="detail-text">surface pressure</div>
+        </div>
+
+        <div class="meteo-items">
+          <div class="detail-value" id="wind-direction">--°</div>
+          <div class="detail-text">wind direction</div>
+          <div class="detail-text" id="wind-flech">↑</div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
